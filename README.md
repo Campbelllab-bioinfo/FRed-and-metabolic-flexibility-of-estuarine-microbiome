@@ -27,3 +27,5 @@ and example inputs.
 
 This repository will be made public once the manuscript is available online.
 If you use this repository, please cite the associated manuscript.
+
+**A mirrored copy of this repository is also available at https://github.com/jojyjohn28/FRed-estuarine-microbiome**
